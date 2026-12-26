@@ -1,0 +1,41 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Datasets
+data/
+datasets/
+
+# Model weights
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Training outputs
+checkpoints/
+outputs/
+runs/
+logs/
+
+# Experiment tracking
+wandb/
+
+# Environment variables and credentials
+.env
+.env.*
+*.key
+
+# Editor settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
